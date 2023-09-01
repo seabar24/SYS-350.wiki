@@ -24,3 +24,4 @@ From there, travel to vSphere using `https://superX.cyber.local`.
 
 ![image](https://github.com/seabar24/SYS-350/assets/71162295/9f52a951-d41a-4895-8135-af5084c6dca5)
 
+## Configuring Datastore
