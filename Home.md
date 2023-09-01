@@ -1,4 +1,6 @@
-# Installation of ESXi
+# Milestone 1
+
+## Installing ESXi
 
 Begin by installing USB Thumbstick and RJ45 cable into correct Super on Server Rack.
 
