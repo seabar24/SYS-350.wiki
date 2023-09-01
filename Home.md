@@ -25,3 +25,24 @@ From there, travel to vSphere using `https://superX.cyber.local`.
 ![image](https://github.com/seabar24/SYS-350/assets/71162295/9f52a951-d41a-4895-8135-af5084c6dca5)
 
 ## Configuring Datastore
+Set/Configure 2 Datastores. Make sure there are 2 devices.
+
+![image](https://github.com/seabar24/SYS-350/assets/71162295/604d0881-c06f-4964-b844-82bf62aa157d)
+
+*If there is trouble, try clearing partition table on other storage device so that capacity is full when using storage.
+
+Add ISO Folder to Datastore 2 and add ISO's for pfSense and xubuntu.
+
+![image](https://github.com/seabar24/SYS-350/assets/71162295/a5604635-38cf-4372-9b0e-a8f0f974666e)
+## PFSense Setup/Configuration
+
+![image](https://github.com/seabar24/SYS-350/assets/71162295/474fe7c8-3b1c-465e-8880-5992ad5f144c)
+![image](https://github.com/seabar24/SYS-350/assets/71162295/6f085c16-91a9-4669-a83e-6880818d1221)
+
+- Linux, Ubuntu (64-bit)
+- Datastore ISO file should be pfsense iso from Datastore 2 ISO Folder.
+- Power on VM and setup firewall accordingly:
+
+![image](https://github.com/seabar24/SYS-350/assets/71162295/6e528fa2-320c-46dc-b610-45558513c390)
+
+
