@@ -45,4 +45,21 @@ Add ISO Folder to Datastore 2 and add ISO's for pfSense and xubuntu.
 
 ![image](https://github.com/seabar24/SYS-350/assets/71162295/6e528fa2-320c-46dc-b610-45558513c390)
 
+## MGMT Setup/Configuration
 
+- Use xubuntu ISO from Database 2 for CD.
+- Red Hat Enterprise Linux 7 (64-bit) for Guest OS.
+- Thin Provisioned Disk
+- **FOR INSTALLATION SET NET ADAPTER to `VM NETWORK`, THEN SWITCH TO `350-INTERNAL` FOR NETWORK CONFIG!**
+
+![image](https://github.com/seabar24/SYS-350/assets/71162295/d479e91d-4335-4967-98e2-f63c773bf96e)
+
+Setup appropriate IP Address, Subnet Mask, Gateway (LAN of Firewall), and DNS Server.
+
+Go to LAN Address of Firewall to continue PFSense setup through Wizard.
+
+- Set Hostname of PFSense to `pfX` where X is Super #.
+- Domain: `yourname.local`
+- Primary DNS Server: Same as mgmt1 DNS Server.
+- Uncheck Unblock RFC1918 Private Networks
+- Secure Admin Password, and then Finish
