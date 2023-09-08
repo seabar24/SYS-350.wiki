@@ -21,4 +21,7 @@
 - Put that to the side for now, and go within Powershell > `sconfig`
 - Download and Install Updates and Pick Recommended:
 ![image](https://github.com/seabar24/SYS-350/assets/71162295/0a977da5-76df-4877-909f-a4f7441c40df)
-
+- Once updates are done Set Updates to Manual and set time to EST
+- Next, run this script for SSH/sysprep in Powershell ISE: https://raw.githubusercontent.com/gmcyber/480share/master/ssh-prep.ps1
+- Comment out the last two lines of the script before running.
+- This will ask for a deployer password to set. Once that's done, run it again commenting out lines 7-10.
