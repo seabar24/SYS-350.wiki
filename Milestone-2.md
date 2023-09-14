@@ -65,3 +65,13 @@ Network Settings:
 - SSO domain name: `vsphere.local` and set Credentials for Password. **REMEMBER THIS.**
 - Uncheck 'Join the VMware's Customer Experience Improvement Program'
 - Finish
+
+vsphere client: `https://vcenter.yourname.local`
+vCenter Server Management: `https://vcenter.yourname.local:5480`
+
+### Updating vCenter
+Head to vCenter Server Management. Go to Update > Available Updates > Select `8.0.1.00300` for Stage and Install.
+
+- Accept End User's License Agreement
+- Uncheck 'Join CEIP'
+- Select 'I have backed up vCenter Server and its associated databases.' (If it fails, we can always reinstall).
