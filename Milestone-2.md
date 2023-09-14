@@ -42,7 +42,7 @@ Once network configuration is done, go within mgmt1 VM Settings and Mount `VMwar
 
 ![image](https://github.com/seabar24/SYS-350/assets/71162295/84372cee-2499-4a73-9e6d-60b9884631ff)
 
-**Once it's Mounted, go within the mgmt1 terminal and navigate to 'VMWare VCSA' > vcsa-ui-installer > lin64. Then run the installer with `./installer`.**
+**Once it's Mounted, go within the mgmt1 terminal and navigate to 'VMWare VCSA' > vcsa-ui-installer > lin64. Then run the installer with `./installer`.** (I was a goober and this confused me for awhile till I saw the video explain it).
 
 ### Installer
 - Go to Install
