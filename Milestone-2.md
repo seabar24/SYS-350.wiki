@@ -25,3 +25,38 @@
 - Next, run this script for SSH/sysprep in Powershell ISE: https://raw.githubusercontent.com/gmcyber/480share/master/ssh-prep.ps1
 - Comment out the last two lines of the script before running.
 - This will ask for a deployer password to set. Once that's done, run it again commenting out lines 7-10.
+
+## vCenter
+
+Go within Wired Connections of mgmt1 and change DNS Sever and Search Domains to the AD-350 DNS Server and Domain.
+
+![image](https://github.com/seabar24/SYS-350/assets/71162295/9d43dccf-d8f5-4003-8551-2d9b400afefe)
+
+After that, add DNS Records for both `vcenter` (10.0.17.3) and `ESXi` (192.168.7.11). Make a new Zone for ESXi IP address in PTR Records.
+
+![image](https://github.com/seabar24/SYS-350/assets/71162295/ea708d2f-2fed-4fa2-8e48-57a24bd7344c)
+
+![image](https://github.com/seabar24/SYS-350/assets/71162295/f548ddff-ff84-46fd-b458-11b9943f2933)
+
+Once network configuration is done, go within mgmt1 VM Settings and Mount `VMware-VCSA-all-8.0.0-20519528.iso` from Datastore 2.
+
+![image](https://github.com/seabar24/SYS-350/assets/71162295/84372cee-2499-4a73-9e6d-60b9884631ff)
+
+**Once it's Mounted, go within the mgmt1 terminal and navigate to 'VMWare VCSA' > vcsa-ui-installer > lin64. Then run the installer with `./installer`.**
+
+### Installer
+- Go to Install
+- Deploy vCenter Server
+- Accept End User License Agreement
+- Set ESXi host or vCenter Server name to `superx.yourname.local`
+- Login in using ESXi Credentials
+- Answer `Yes` to Cert Warning
+- VM name: `vcenter`
+- Set your own root password. **REMEMBER THIS FOR LATER**
+- `Small` Deployment Size and Default Storage size
+- Datastore 2 and Enable Thin Disk Mode
+
+Network Settings:
+
+![image](https://github.com/seabar24/SYS-350/assets/71162295/cfa0ddb1-b980-48c8-be3a-ee1e848695c1)
+
