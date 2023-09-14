@@ -60,3 +60,8 @@ Network Settings:
 
 ![image](https://github.com/seabar24/SYS-350/assets/71162295/cfa0ddb1-b980-48c8-be3a-ee1e848695c1)
 
+### Installer Stage 2
+- I chose to Synchronize time with the ESXi host, though you may want to choose NTP Server and set it as `pool.ntp.org`.
+- SSO domain name: `vsphere.local` and set Credentials for Password. **REMEMBER THIS.**
+- Uncheck 'Join the VMware's Customer Experience Improvement Program'
+- Finish
