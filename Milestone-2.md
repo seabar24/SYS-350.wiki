@@ -75,3 +75,26 @@ Head to vCenter Server Management. Go to Update > Available Updates > Select `8.
 - Accept End User's License Agreement
 - Uncheck 'Join CEIP'
 - Select 'I have backed up vCenter Server and its associated databases.' (If it fails, we can always reinstall).
+
+Once done, vSphere client will be down for a few minutes trying to reconnect. Once vCenter is up again, login and create a Datacenter named `SYS350`. As well as a host named after your `superx.yourname.local`, using `root` and your ESXi Credentials. Keep everything else default and make sure it's added to your SYS350 Datacenter.
+
+### Adding Licenses
+- Once host is created, you can go to the 'Manage Licenses' tab at the top of page and add the license keys for both your Datacenter and Host.
+- Under 'Add' in Licenses, add the following two License keys one line after another: 
+
+`ESXi: 156AJ-JE31M-589N8-0P2RP-2JFHN`;
+`vCenter Server: JM437-QC00L-58TN4-0L8KP-28E00`
+
+- Name the License keys appropriately
+- Once finish, head over to the 'Assets' tab and assign the licenses for `vcenter server systems` and `hosts`.
+## SSO Integration
+- Make sure that vcenter and ESXi are part of the DNS Records as in the previous part.
+- Go to 'Administrator' from Inventory and head over to Configuration under 'Single Sign On'.
+![image](https://github.com/seabar24/SYS-350/assets/71162295/e54a66e9-2de6-4eb8-83e7-8cb76003dd09)
+- From here, select 'Active Directory Domain' and 'Join AD'. 
+- Join vCenter to `yourname.local` and your Domain Admin Credentials to add it.
+- From there head to 'Identity Sources' and `yourname.local` to the list. Make sure to set it as Default.
+- Move to 'Users and Groups' under Single Sign On. Go to Groups> Administrator > in Administrator add member named Domain Admins under the `yourname.local` Domain.
+- Once complete, logout and back in as your Domain Admin account.
+
+![image](https://github.com/seabar24/SYS-350/assets/71162295/b64021f2-c74c-4d53-bb9f-55c68fac45c5)
