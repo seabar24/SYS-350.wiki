@@ -38,5 +38,29 @@
 - From mgmt1, SSH into your `superx.yourname.local` and traverse to your Datastore 2. 
 - Do a `wget` for http://192.168.7.241/isos/ubuntu-22.04-live-server-amd64.iso for **ODD** number. And http://192.168.7.241/isos/ubuntu-22.04-live-server-amd64.iso for **EVEN**.
 
+- Go through the VM Creation under `super1.sean.local` and make a new VM called `ubuntu-yourname`.
 
+Make the VM according to these crieterias:
 
+![image](https://github.com/seabar24/SYS-350/assets/71162295/694901b6-e91d-48c8-9c75-460befc03719)
+
+- Set the Datastore iso to the `ubuntu-22.04-live-server-amd64.iso` and go through the install/update.
+
+- Install (normal) Ubuntu
+- Default for everything else
+- Add a User called `deployer` w/ a password
+- Finish up by waiting for install to complete. (There may be trouble when trying to do install, if so try rebooting/stopping update and then once rebooted, try logging in.)
+- install open-vm-tools
+- install perl if it's not already installed
+- Power down the VM and take a snapshot called "Base". This will be used as the template for ubuntu machines.
+
+- Next, right-click on the VM and choose `Template` > `Convert to Template`.
+- From here, we are going to create an ubuntu specification under VM Customization Specifications. (`Menu at Top Left` > `Policies and Profiles` > `VM Customization Specifications`).
+
+- Create the VM Customization Specifications according to this:
+
+![image](https://github.com/seabar24/SYS-350/assets/71162295/e25f05ac-26bf-4b50-9e9f-692eb1286801)
+
+## Trouble in Lab
+
+The most trouble I had during this lab was during the Ubuntu-22.04 install and creating template. Every time I would try to finish the install, it would start to loop a certain part of the install and never exit it. Even when selecting the option to reboot/cancel update, it wouldn't stop looping. Talking with Ryan about it, there may be issues with the mirrors from the Ubuntu ISO. I was unable to to try and fix this issue, so I continued past doing the proper install of the VM, and cloned it to learn more about the process of creating templates. 
