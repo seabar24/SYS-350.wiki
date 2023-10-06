@@ -4,7 +4,7 @@
 
 ## Recordings
 
-* [Milestone 4.1 - Automation w/ pyvmomi]()
+* [Milestone 4.1 - Automation w/ pyvmomi recording]()
 
 ## Screenshots
 Visual Studio with github cloned:
