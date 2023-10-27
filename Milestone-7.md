@@ -1,6 +1,6 @@
 ## Milestone 7 Recording
 
-* [Milestone 7 Recording]()
+* [Milestone 7 Recording](https://drive.google.com/file/d/1KgWZM-wyjzDTvcjutH8_AHGLDh67VrXM/view?usp=sharing)
 
 ## New Networks
 
