@@ -70,3 +70,4 @@ This may or may not have anything to do with the Netplan Config, so if setting u
 
 ![image](https://github.com/seabar24/SYS-350/assets/71162295/14273303-4f09-4694-82de-cf80589680d3)
 
+Similar to netplan setup, run a `netplan apply` after editing the file.
