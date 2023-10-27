@@ -26,6 +26,9 @@ Finally, you are going to go within the `pfsense` Virtual Machine and assign the
 
 ## Firewall Settings
 
+Once you're in the pfsense for your network, login with your same credentials from the original setup of pfsense.
+
+Go to `Firewall` > `Rules` and setup each network similar to what is below.
 ### WAN
 ![image](https://github.com/seabar24/SYS-350/assets/71162295/fd6fc277-b5c2-4456-9643-fc8c32f66793)
 
@@ -37,6 +40,12 @@ Finally, you are going to go within the `pfsense` Virtual Machine and assign the
 
 ### MGMT
 ![image](https://github.com/seabar24/SYS-350/assets/71162295/d45a0afd-fdd6-4c54-912b-f0df7eae53fb)
+
+### Port Forwarding
+
+Go to `Firewall` > `NAT` and create the following rules for `Port Forwarding`:
+
+![image](https://github.com/seabar24/SYS-350/assets/71162295/1d83c463-8c29-4ee1-9a7c-ae58a07b7a84)
 
 ## Netplan Configuration
 
