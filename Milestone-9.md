@@ -1,5 +1,4 @@
-## Milestone 9 - OpenStack Tutorials
-### Tutorial 3
+## Tutorial 3
 To create an temporary alias: `alias openstack=“microstack.openstack”`  
 List OpenStack services: `openstack catalog list`  
 ![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/31c05c90-4bb5-4f5c-9759-d4b3cacc755a)  
@@ -24,7 +23,7 @@ Nova is the OpenStack compute service. It is responsible for instance scheduling
 To list all hypervisors managed by Nova: `openstack hypervisor list`  
 ![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/6c9c310a-10cd-4d8d-b4d4-facf013fb999)  
   
-### Tutorial 4
+## Tutorial 4
 To change theme:  
 - Hover over drop down menu in top right corner  
 - Choose between theme options  
@@ -63,7 +62,7 @@ This menu include the following sections
 - Groups
 - Roles
 - Application Credentials
-### Tutorial 5
+## Tutorial 5
 To upload an image to Glance:  
 ```
 openstack image create --disk-format qcow2 --min-disk 8 --min-ram 512 --file ~/Downloads/focal-server-cloudimg-amd64-disk-kvm.img --private ubuntu-focal
@@ -88,7 +87,7 @@ Manage flavors through OpenStack dashboard:
 - Navigate to "Admin">"Compute">"Flavors"  
 - Click "Create Flavor"  
 ![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/79776c1e-e14a-4c63-aa83-4b18dfb8a250)  
-### Tutorial 6
+## Tutorial 6
 To create a new domain: `openstack domain create [DOMAIN NAME]`  
 ![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/620a8469-3042-4549-816d-926456868238)
   
@@ -141,7 +140,8 @@ Manage membership and assignments through OpenStack dashboard:
 ![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/cdf48db4-e4d6-494f-9c31-581b276cff4d)
 - Click "Add User" to add a user to a group
 The same process can be followed for adding users to a project. Navigate to "Identity">"Projects" to do that.  
-### Tutorial 7
+
+## Tutorial 7
 Switch to the User Account:  
 - Sign into OpenStack > Top Right click “OpenStack RC File”. This will download OpenStack RC File to edit the configuration to setup the User Account.
 - Make sure you are signed with the credentials:
@@ -187,7 +187,8 @@ On the left side of the menu > Project > Computer > Key Pairs
   
 Create the Key Pair and the Public Key should be created for the “mykeypair”:  
 ![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/00d94572-86c9-470b-b007-176d1cd49809)  
-### Tutorial 8
+
+## Tutorial 8
 First log in to either the OpenStack Client via Terminal using the _myuser_ creds.  
 Or  
 The OpenStack dashboard using Domain, username, and password for _myuser_  
@@ -299,7 +300,8 @@ Name your security group and click “Create Security Group”
 Within the “Manage Rules” choose the rule named “SSH” and then click “Add”  
 ![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/3d9fe633-8e71-47fb-a20c-34d8bdc9978f)  
 ![image](https://github.com/cdbizzle/Tech-Journal/assets/71033480/50494e06-029a-4f76-a6c7-1da3b8d9f077)  
-### Tutorial 9
+
+## Tutorial 9
 Launch Instances:  
 You can launch multiple instances simultaneously within OpenStack. Type the command:  
 ```
