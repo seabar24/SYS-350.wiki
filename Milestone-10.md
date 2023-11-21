@@ -43,4 +43,8 @@ Finally, name your VM and click "Finish". Make sure that "Customize configuratio
 
 ![image](https://github.com/seabar24/SYS-350/assets/71162295/2d27c6a7-c871-4332-acd5-e4ab3af93765)
 
+Edit the configuration for the VM similar to this:
+
+![image](https://github.com/seabar24/SYS-350/assets/71162295/33e22edc-8b6c-4c6f-be7c-e94fd4fe490f)
+
 ## Image Import
