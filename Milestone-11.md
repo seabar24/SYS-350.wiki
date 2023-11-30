@@ -47,7 +47,7 @@ Make sure `Remote Desktop` is enabled and `HyperV-WAN` has an IPv4 Static Addres
 
 ## WAC Install
 
-To install the Windows Admin Center (WAC), I decided to go to the https://aka.ms/WACDownload site and download the wizard from there.
+To install the Windows Admin Center (WAC), I decided to go to the https://aka.ms/WACDownload site and download the install wizard from there.
 
 Go through the default wizard setup for the WAC and then traverse to your Hyper-V IP Address. From there, sign-in with your credentials.
 
