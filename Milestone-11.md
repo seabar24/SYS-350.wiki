@@ -102,6 +102,9 @@ Go within the `Settings...` of the VM and follow a similar configuration
 `Connect...` to window into the VM and start configuring the pfsense similar to below:
 
 ![image](https://github.com/seabar24/SYS-350/assets/71162295/d69dff20-b08a-40cc-9e2d-50da7dc4b344)
+- WAN being the IP Address from the Network Assignments
+- LAN being a static address chosen
+- WAN Upstream Gateway should be room gateway within Network Assignment 
 
 We'll finish setting up the pfsense in the Windows 11 VM Creation.
 
