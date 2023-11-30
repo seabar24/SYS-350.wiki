@@ -37,6 +37,24 @@ From there, rename the Internal Switch to `LAN-INTERNAL`.
 
 ![image](https://github.com/seabar24/SYS-350/assets/71162295/95b070d0-52d0-4954-9824-1f6c33f8e00e)
 
+Apply and click 'Ok' to save the Virtual Switches.
 
+Then go to `Local Server` in Server Manager and configure the Server similar to this:
+
+![image](https://github.com/seabar24/SYS-350/assets/71162295/e1add7c5-c533-424f-becd-b1d870fe2d2b)
+
+Make sure `Remote Desktop` is enabled and `HyperV-WAN` has an IPv4 Static Address.
+
+## WAC Install
+
+To install the Windows Admin Center (WAC), I decided to go to the https://aka.ms/WACDownload site and download the wizard from there.
+
+Go through the default wizard setup for the WAC and then traverse to your Hyper-V IP Address. From there, sign-in with your credentials.
+
+![image](https://github.com/seabar24/SYS-350/assets/71162295/dd2fe52a-8bad-4802-872b-8edfd3398680)
+
+This will take you to you WAC page. You can manage your Hyper-V from this site instead of Server Manager.
+
+![image](https://github.com/seabar24/SYS-350/assets/71162295/2c3b2727-96c7-48ff-bc4a-af050c30f590)
 
 
