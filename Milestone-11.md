@@ -57,4 +57,64 @@ This will take you to you WAC page. You can manage your Hyper-V from this site i
 
 ![image](https://github.com/seabar24/SYS-350/assets/71162295/2c3b2727-96c7-48ff-bc4a-af050c30f590)
 
+## pfsense VM
 
+
+
+## Windows 11 VM
+
+I went within the Hyper-V Server to https://developer.microsoft.com/en-us/windows/downloads/virtual-machines/.
+
+From here, I choose to download for HyperV and once the download was finished, unzipped the file to the `WinDev2311Eval.HyperV`.
+
+![image](https://github.com/seabar24/SYS-350/assets/71162295/2f1390e1-fc49-49c0-bdfa-a7f84665bf63)
+
+From here, I went within the Hyper-V Manager and choose `New` > `Virtual Machine` and went through the wizard to complete setting up the VM.
+
+![image](https://github.com/seabar24/SYS-350/assets/71162295/13965ed2-5094-4eb3-95fa-bdc43fb7d67e)
+
+Named the VM `Windows11-Super1`
+
+![image](https://github.com/seabar24/SYS-350/assets/71162295/6723cb65-eda4-468c-af64-6e16fbeefbda)
+
+Specified `Generation 2`
+
+![image](https://github.com/seabar24/SYS-350/assets/71162295/73eee438-959a-4286-b574-60a07c99fcd8)
+
+Assigned Memory
+
+![image](https://github.com/seabar24/SYS-350/assets/71162295/2e45ae2e-be44-4ca6-8dd8-a20efe0b89b7)
+
+Set Network to `LAN-INTERNAL`
+
+![image](https://github.com/seabar24/SYS-350/assets/71162295/495ad94c-07f3-41fb-9fa7-666062f286c7)
+
+Finally, set the Virtual Hard Disk to your `WinDev2311Eval`.
+
+![image](https://github.com/seabar24/SYS-350/assets/71162295/12514036-9fa1-40bc-9853-22175b672709)
+
+Then click `Finish` making sure everything looks similar to below:
+
+![image](https://github.com/seabar24/SYS-350/assets/71162295/989acc88-2761-4936-a38b-690520b96da0)
+
+Click `Power On` and wait for the setup for the VM to complete. Once done, go over to the bottom right task bar and select the `All Settings` option within the `Network Internet Access` area.
+
+![image](https://github.com/seabar24/SYS-350/assets/71162295/042e19e2-1809-4a0a-8b8b-3695fe8e88fa)
+
+Go to `Network & internet` > `Ethernet` > And then configure IPv4 address similar to below:
+
+![image](https://github.com/seabar24/SYS-350/assets/71162295/a4bb6425-3757-40a3-b7c4-03e5ec07088d)
+
+### pfsense Setup
+
+Traverse to the LAN IP Address of your pfsense within the Windows 11 VM.
+
+Use the default credentials for pfsense and go through the setup wizard.
+
+Make sure to set the follow:
+- Hostname: fw-super1
+- Domain: sean.local
+- Primary/Alternate DNS: 192.168.4.4, 192.168.4.5
+- Uncheck `Block bogon networks`
+
+Finish and reload firewall and you should be all setup with your Windows 11 VM
