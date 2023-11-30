@@ -59,7 +59,51 @@ This will take you to you WAC page. You can manage your Hyper-V from this site i
 
 ## pfsense VM
 
+Within the HyperV Server, you can download the pfsense ISO from http://192.168.7.241/isos.
 
+Once downloaded, go within the Hyper-V Manager and choose `New` > `Virtual Machine` and went through the wizard to complete setting up the VM.
+
+![image](https://github.com/seabar24/SYS-350/assets/71162295/13965ed2-5094-4eb3-95fa-bdc43fb7d67e)
+
+Name `fw-super1`
+
+![image](https://github.com/seabar24/SYS-350/assets/71162295/19d70033-0ef4-4ea3-9818-56ec56a553a8)
+
+Specified `Generation 2`
+
+![image](https://github.com/seabar24/SYS-350/assets/71162295/6a2ff210-58f9-4d1f-9ade-69a79692950e)
+
+Assigned default memory
+
+![image](https://github.com/seabar24/SYS-350/assets/71162295/372b209d-2128-493c-ad16-078cafa769da)
+
+Assigned Network HyperV-WAN (will add a second network adapter later on)
+
+![image](https://github.com/seabar24/SYS-350/assets/71162295/17ded827-6a66-4ac2-a0c8-583c4bd057b3)
+
+Select `Create a virtual hard disk` and keep it the default
+
+![image](https://github.com/seabar24/SYS-350/assets/71162295/ca9870fa-f3d3-44bf-90a6-14afa1faea04)
+
+For installation options, select `Install an operating system from a bootable image file` and select the pfSense file
+
+![image](https://github.com/seabar24/SYS-350/assets/71162295/c3663280-03d6-4826-abc7-2a473ae06b90)
+
+Click `Finish` and your VM is created
+
+![image](https://github.com/seabar24/SYS-350/assets/71162295/40f15c39-fc63-4afa-bdcf-83ae94e123b9)
+
+Go within the `Settings...` of the VM and follow a similar configuration
+
+![image](https://github.com/seabar24/SYS-350/assets/71162295/55ef6438-fbc5-4ade-b1e7-c9a361a4c069)
+
+`Power On` and wait for the install to finish.
+
+`Connect...` to window into the VM and start configuring the pfsense similar to below:
+
+![image](https://github.com/seabar24/SYS-350/assets/71162295/d69dff20-b08a-40cc-9e2d-50da7dc4b344)
+
+We'll finish setting up the pfsense in the Windows 11 VM Creation.
 
 ## Windows 11 VM
 
@@ -69,9 +113,7 @@ From here, I choose to download for HyperV and once the download was finished, u
 
 ![image](https://github.com/seabar24/SYS-350/assets/71162295/2f1390e1-fc49-49c0-bdfa-a7f84665bf63)
 
-From here, I went within the Hyper-V Manager and choose `New` > `Virtual Machine` and went through the wizard to complete setting up the VM.
-
-![image](https://github.com/seabar24/SYS-350/assets/71162295/13965ed2-5094-4eb3-95fa-bdc43fb7d67e)
+Go to Hyper-V Manager and select `New` > `Virtual Machine`
 
 Named the VM `Windows11-Super1`
 
