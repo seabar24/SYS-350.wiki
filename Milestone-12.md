@@ -41,3 +41,12 @@ Click `Finish` and then the Child Disk will be created. You can view it at in th
 
 ![image](https://github.com/seabar24/SYS-350/assets/71162295/9c692270-8da2-46d7-92df-7de0ff8c535a)
 
+## Powershell Automation
+
+Go to Powershell within your Hyper-V Server and enter Administrator mode.
+
+From there, you can enter the following command to get a list of Hyper-V Commands to use:
+
+`Get-Command -Module hyper-v | Out-GridView`
+
+![image](https://github.com/seabar24/SYS-350/assets/71162295/4e874f42-6fda-4c4d-828d-8e6c4791f769)
