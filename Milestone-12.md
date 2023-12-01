@@ -1,4 +1,4 @@
-## Pre-Lab Setup
+## Parent Disk
 
 Download Ubuntu-22.04 (Live Server) from http://192.168.7.241/isos and prepare to create VM in HyperV
 
@@ -9,4 +9,35 @@ Make a VM similar to this configuration:
 - At least 2 GiB in RAM
 - Network: HyperV-WAN
 - DVD Drive: ubuntu-22.04-live-server
+
+Power on the VM and go through the Ubuntu Install. This will take a bit, ~10 mins
+
+Once that's done, login and run the following [script](https://github.com/gmcyber/480share/blob/master/hyperv-ubuntu-sealer.sh) and wait for it to complete. This will prepare the VM for Cloning.
+
+Power down the machine and create a "snapshot" by right-click the VM and selecting `Checkpoint`
+
+![image](https://github.com/seabar24/SYS-350/assets/71162295/cdc77323-0a39-4603-88a8-dd25b254aead)
+
+Traverse to `C:\Users\Public\Documents\Hyper-V\Virtual hard disks` and you will be able to find you VM's Hard Disks
+
+![image](https://github.com/seabar24/SYS-350/assets/71162295/3c98c0eb-0e61-4815-87c4-6a3fcc9aa9a9)
+
+Set the Ubuntu VM's Hard Disk to `Read-Only` within the properties.
+
+![image](https://github.com/seabar24/SYS-350/assets/71162295/588b4e40-6a64-41f9-995f-98aa6865d1a8)
+
+## Child Disk
+
+Within Hyper-V Manager, go to your Super > `New` > `Hard Disk` and go through the creation until "Choosing Disk Type" and select `Differencing`
+
+![image](https://github.com/seabar24/SYS-350/assets/71162295/0660a138-3745-45d2-91a0-c99775dd7e4b)
+
+- Name the child disk to whatever you want
+- Configure the Disk based off the previous Ubuntu Hard Disk
+
+![image](https://github.com/seabar24/SYS-350/assets/71162295/4cc65c29-37e9-4429-bccb-22f089a94c3d)
+
+Click `Finish` and then the Child Disk will be created. You can view it at in the same location as the Parent Hard Disk.
+
+![image](https://github.com/seabar24/SYS-350/assets/71162295/9c692270-8da2-46d7-92df-7de0ff8c535a)
 
