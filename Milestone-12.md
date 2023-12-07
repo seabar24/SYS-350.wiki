@@ -56,3 +56,11 @@ To Stop a VM via Powershell, run the command:
 `Stop-VM -Name ____`
 
 - Replace ____ with the name of the Vm you wish to stop
+
+To Create a Checkpoint for a VM, run the command:
+
+`Checkpoint-VM -Name X -SnapshotName Y`
+- Replace X with the name of the VM
+- Replace Y with the Snapshots Name
+
+![image](https://github.com/seabar24/SYS-350/assets/71162295/b63076c6-2ba9-442c-a4d9-79ecaf8846ac)
