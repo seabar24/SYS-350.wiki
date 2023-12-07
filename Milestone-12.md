@@ -78,3 +78,5 @@ To change the network a VM via powershell, run the command:
 
 - Replace X with the name of the VM
 - Replace Y with the network you want to change to
+
+![image](https://github.com/seabar24/SYS-350/assets/71162295/89160e10-0a28-4fc8-83bb-a288120980a2)
