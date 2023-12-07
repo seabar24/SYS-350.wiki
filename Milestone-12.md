@@ -72,4 +72,9 @@ To Start a VM via Powershell, run the command:
 
 - Replace X with the name of the VM you want to start
 
+To change the network a VM via powershell, run the command:
 
+`Connect-VmNetworkAdapter -VMName X -Switchname Y`
+
+- Replace X with the name of the VM
+- Replace Y with the network you want to change to
