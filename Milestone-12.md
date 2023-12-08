@@ -80,3 +80,14 @@ To change the network a VM via powershell, run the command:
 - Replace Y with the network you want to change to
 
 ![image](https://github.com/seabar24/SYS-350/assets/71162295/89160e10-0a28-4fc8-83bb-a288120980a2)
+
+### Linked Clones Automation
+
+[LinkedClones.ps1](https://github.com/seabar24/SYS-350/blob/Home/LinkedClones.ps1)
+> Script for automating process of creating Linked Clones.
+
+> VM Name, VHDX file Path, and SwitchName are Hardcoded to my environment.
+
+## Reflection
+
+My reflection on this and how it was done with pyvmomi was that this was a lot easier to automate compared to pyvmomi. In pyvmomi, it would be several hundred lines of code and require more parameters to actually get working. As well as having an understanding of python to program it. With Powershell, since it's a part of Windows like Hyper-V, it all worked seamlessly and was straightforward.
