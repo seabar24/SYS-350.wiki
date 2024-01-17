@@ -37,7 +37,7 @@ Add ISO Folder to Datastore 2 and add ISO's for pfSense and xubuntu.
 ![image](https://github.com/seabar24/SYS-350/assets/71162295/474fe7c8-3b1c-465e-8880-5992ad5f144c)
 ![image](https://github.com/seabar24/SYS-350/assets/71162295/6f085c16-91a9-4669-a83e-6880818d1221)
 
-- Linux, Ubuntu (64-bit)
+- Other, FreeBSD12 (32-bit)
 - Datastore ISO file should be pfsense iso from Datastore 2 ISO Folder.
 - Power on VM and setup firewall accordingly:
 
